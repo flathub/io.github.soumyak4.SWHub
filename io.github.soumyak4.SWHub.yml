@@ -17,8 +17,8 @@ modules:
       - cp -a bin/ lib/ share/ "$FLATPAK_DEST/"
     sources:
       - type: archive
-        url: https://github.com/SoumyaK4/SWHub/releases/download/SWHub-v0.2.19/SWHub-linux-x64-flatpak-payload-with-metadata.tar.xz
-        sha256: 8bac744eb41ac10aaf23175f33f253bba0853c7b47c29a1e6ad340b1a5156d38
+        url: https://github.com/SoumyaK4/SWHub/releases/download/SWHub-v0.2.20/SWHub-linux-x64-flatpak-payload-with-metadata.tar.xz
+        sha256: b75d6a637acd67cdf963bccee584bc01cfa98b9cbfa803f27b613b84d5ca1663
         strip-components: 0
         only-arches:
           - x86_64
@@ -28,8 +28,8 @@ modules:
           tag-pattern: '^SWHub-v([0-9.]+)$'
           asset-name: 'SWHub-linux-x64-flatpak-payload-with-metadata.tar.xz'
       - type: archive
-        url: https://github.com/SoumyaK4/SWHub/releases/download/SWHub-v0.2.19/SWHub-linux-arm64-flatpak-payload-with-metadata.tar.xz
-        sha256: 8111d8907451b101ada64c2d133e9457081c569fc51c6e52fd253160fabe043b
+        url: https://github.com/SoumyaK4/SWHub/releases/download/SWHub-v0.2.20/SWHub-linux-arm64-flatpak-payload-with-metadata.tar.xz
+        sha256: c8c38d4268e0a7e378326f83ab42a60271d980e66683594909b82400a6aaf54c
         strip-components: 0
         only-arches:
           - aarch64
